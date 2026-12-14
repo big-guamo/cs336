@@ -53,6 +53,10 @@ B200 是 sm_100（Blackwell），CUDA 12.8+ 才支持，上面两个版本都满
 上面要求，得换对应的 CUDA 轮子（A1 是纯 PyPI torch，可换 cu12x 构建；A5 的 cu129 索引在
 `pyproject.toml` 的 `[[tool.uv.index]]` 里）。
 
+⚠️ A5 的 `pyproject.toml` 把 `[tool.uv] environments` 限定为 `darwin-arm64` 和
+`linux-x86_64`：如果 GPU 机器是 ARM Linux（Grace 之类），`uv sync` 会直接报不支持该平台，
+需要先把 `linux-x86_64` 那一行改成对应架构再重新 `uv lock`。
+
 ### 数据
 
 A1 的数据不在仓库里，到新机器后重下：
