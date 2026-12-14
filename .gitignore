@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+
+# OS
+.DS_Store
+
+# CS336 A1 corpora: 2–11 GB, re-download with scripts/download_*.sh
+/assignment1-basics/data/
+*.chunks.json
+
+# experiment outputs
+wandb/
