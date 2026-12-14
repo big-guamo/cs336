@@ -7,6 +7,7 @@ assignment1-basics/      # A1: BPE tokenizer / Transformer / AdamW / training lo
 assignment5-alignment/   # A5: GRPO / DPO / reward modeling
 scripts/                 # 数据下载、环境自检、GPU 机器一键装环境
 SETUP.md                 # macOS 本机环境说明（uv、镜像、数据校验）
+A1_START_HERE.md         # A1 新手路线图（按顺序做什么、怎么用测试）
 ```
 
 两个作业各自有独立的 `pyproject.toml` + `uv.lock` + `.venv`（Python 版本约束不同，别混用）。
